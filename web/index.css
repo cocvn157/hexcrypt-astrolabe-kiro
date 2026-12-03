@@ -1,0 +1,57 @@
+@import "tailwindcss";
+@import "@fontsource/ibm-plex-sans/400.css";
+@import "@fontsource/ibm-plex-sans/500.css";
+@import "@fontsource/ibm-plex-sans/600.css";
+@import "@fontsource/ibm-plex-mono/400.css";
+@import "@fontsource/ibm-plex-mono/500.css";
+@import "@fontsource/ibm-plex-mono/600.css";
+
+@layer base {
+  :root {
+    color-scheme: dark;
+    --bg-canvas: #090b0e;
+    --bg-panel: #11141b;
+    --bg-well: #181d26;
+    --ink-primary: #ece7dc;
+    --ink-secondary: #a59f93;
+    --ink-muted: #6e6a61;
+    --brass: #c89b3c;
+    --sage: #34d399;
+    --amber: #e5a84b;
+    --crimson: #f87171;
+    --hairline: rgba(236, 231, 220, 0.08);
+    --hairline-brass: rgba(200, 155, 60, 0.36);
+  }
+
+  html,
+  body {
+    background-color: var(--bg-canvas);
+    color: var(--ink-primary);
+    font-family: "IBM Plex Sans", system-ui, -apple-system, sans-serif;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    overflow-x: hidden;
+  }
+}
+
+.font-display {
+  font-family: "Palatino Linotype", "Book Antiqua", Georgia, serif;
+}
+
+.font-mono-tabular {
+  font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.panel-surface {
+  background-color: var(--bg-panel);
+  border: 1px solid var(--hairline);
+}
+
+.well-surface {
+  background-color: var(--bg-well);
+  border: 1px solid var(--hairline);
+}

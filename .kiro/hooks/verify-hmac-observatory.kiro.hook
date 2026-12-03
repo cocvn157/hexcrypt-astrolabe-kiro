@@ -1,0 +1,19 @@
+{
+  "enabled": true,
+  "name": "Verify HexCrypt HMAC Observatory & Aging Engine",
+  "description": "Runs TypeScript strict typecheck and the WebCrypto Vitest suite whenever observatory engine, UI components, or test files are modified.",
+  "version": "1",
+  "when": {
+    "type": "fileEdited",
+    "patterns": [
+      "shared/**/*.ts",
+      "web/**/*.ts",
+      "web/**/*.tsx",
+      "tests/**/*.ts"
+    ]
+  },
+  "then": {
+    "type": "runCommand",
+    "command": "npx.cmd tsc --noEmit && npx.cmd vitest run"
+  }
+}
